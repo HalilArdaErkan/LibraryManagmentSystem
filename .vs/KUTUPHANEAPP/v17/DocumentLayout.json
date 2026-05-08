@@ -1,0 +1,167 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Victus\\source\\repos\\KUTUPHANEAPP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{514BD086-7111-4B88-93B9-09E98FE358A4}|KUTUPHANEAPP\\LIBRARYAPP.csproj|C:\\Users\\Victus\\source\\repos\\KUTUPHANEAPP\\kutuphaneapp\\memberrecordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{514BD086-7111-4B88-93B9-09E98FE358A4}|KUTUPHANEAPP\\LIBRARYAPP.csproj|solutionrelative:kutuphaneapp\\memberrecordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{514BD086-7111-4B88-93B9-09E98FE358A4}|KUTUPHANEAPP\\LIBRARYAPP.csproj|c:\\users\\victus\\source\\repos\\kutuphaneapp\\kutuphaneapp\\loanform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{514BD086-7111-4B88-93B9-09E98FE358A4}|KUTUPHANEAPP\\LIBRARYAPP.csproj|solutionrelative:kutuphaneapp\\loanform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{514BD086-7111-4B88-93B9-09E98FE358A4}|KUTUPHANEAPP\\LIBRARYAPP.csproj|C:\\Users\\Victus\\source\\repos\\KUTUPHANEAPP\\kutuphaneapp\\indexform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{514BD086-7111-4B88-93B9-09E98FE358A4}|KUTUPHANEAPP\\LIBRARYAPP.csproj|solutionrelative:kutuphaneapp\\indexform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{514BD086-7111-4B88-93B9-09E98FE358A4}|KUTUPHANEAPP\\LIBRARYAPP.csproj|C:\\Users\\Victus\\source\\repos\\KUTUPHANEAPP\\kutuphaneapp\\loanform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{514BD086-7111-4B88-93B9-09E98FE358A4}|KUTUPHANEAPP\\LIBRARYAPP.csproj|solutionrelative:kutuphaneapp\\loanform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{514BD086-7111-4B88-93B9-09E98FE358A4}|KUTUPHANEAPP\\LIBRARYAPP.csproj|C:\\Users\\Victus\\source\\repos\\KUTUPHANEAPP\\kutuphaneapp\\indexform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{514BD086-7111-4B88-93B9-09E98FE358A4}|KUTUPHANEAPP\\LIBRARYAPP.csproj|solutionrelative:kutuphaneapp\\indexform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{514BD086-7111-4B88-93B9-09E98FE358A4}|KUTUPHANEAPP\\LIBRARYAPP.csproj|C:\\Users\\Victus\\source\\repos\\KUTUPHANEAPP\\kutuphaneapp\\booksrecordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{514BD086-7111-4B88-93B9-09E98FE358A4}|KUTUPHANEAPP\\LIBRARYAPP.csproj|solutionrelative:kutuphaneapp\\booksrecordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{514BD086-7111-4B88-93B9-09E98FE358A4}|KUTUPHANEAPP\\LIBRARYAPP.csproj|C:\\Users\\Victus\\source\\repos\\KUTUPHANEAPP\\kutuphaneapp\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{514BD086-7111-4B88-93B9-09E98FE358A4}|KUTUPHANEAPP\\LIBRARYAPP.csproj|solutionrelative:kutuphaneapp\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{514BD086-7111-4B88-93B9-09E98FE358A4}|KUTUPHANEAPP\\LIBRARYAPP.csproj|C:\\Users\\Victus\\source\\repos\\KUTUPHANEAPP\\kutuphaneapp\\finesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{514BD086-7111-4B88-93B9-09E98FE358A4}|KUTUPHANEAPP\\LIBRARYAPP.csproj|solutionrelative:kutuphaneapp\\finesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "INDEXFORM.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\KUTUPHANEAPP\\KUTUPHANEAPP\\INDEXFORM.cs",
+              "RelativeDocumentMoniker": "KUTUPHANEAPP\\INDEXFORM.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\KUTUPHANEAPP\\KUTUPHANEAPP\\INDEXFORM.cs [Tasar\u0131m]",
+              "RelativeToolTip": "KUTUPHANEAPP\\INDEXFORM.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T20:20:15.391Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LOANFORM.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\KUTUPHANEAPP\\KUTUPHANEAPP\\LOANFORM.cs",
+              "RelativeDocumentMoniker": "KUTUPHANEAPP\\LOANFORM.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\KUTUPHANEAPP\\KUTUPHANEAPP\\LOANFORM.cs",
+              "RelativeToolTip": "KUTUPHANEAPP\\LOANFORM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T16:21:48.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LOANFORM.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\KUTUPHANEAPP\\KUTUPHANEAPP\\LOANFORM.cs",
+              "RelativeDocumentMoniker": "KUTUPHANEAPP\\LOANFORM.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\KUTUPHANEAPP\\KUTUPHANEAPP\\LOANFORM.cs [Tasar\u0131m]",
+              "RelativeToolTip": "KUTUPHANEAPP\\LOANFORM.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T20:04:27.151Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MEMBERRECORDFORM.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\KUTUPHANEAPP\\KUTUPHANEAPP\\MEMBERRECORDFORM.cs",
+              "RelativeDocumentMoniker": "KUTUPHANEAPP\\MEMBERRECORDFORM.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\KUTUPHANEAPP\\KUTUPHANEAPP\\MEMBERRECORDFORM.cs",
+              "RelativeToolTip": "KUTUPHANEAPP\\MEMBERRECORDFORM.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAowIQAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T11:58:07.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BOOKSRECORDFORM.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\KUTUPHANEAPP\\KUTUPHANEAPP\\BOOKSRECORDFORM.cs",
+              "RelativeDocumentMoniker": "KUTUPHANEAPP\\BOOKSRECORDFORM.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\KUTUPHANEAPP\\KUTUPHANEAPP\\BOOKSRECORDFORM.cs",
+              "RelativeToolTip": "KUTUPHANEAPP\\BOOKSRECORDFORM.cs",
+              "ViewState": "AgIAAPAAAAAAAAAAAAAuwMcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T11:58:37.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "INDEXFORM.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\KUTUPHANEAPP\\KUTUPHANEAPP\\INDEXFORM.cs",
+              "RelativeDocumentMoniker": "KUTUPHANEAPP\\INDEXFORM.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\KUTUPHANEAPP\\KUTUPHANEAPP\\INDEXFORM.cs",
+              "RelativeToolTip": "KUTUPHANEAPP\\INDEXFORM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHoAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T14:30:55.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LOGINFORM.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\KUTUPHANEAPP\\KUTUPHANEAPP\\LOGINFORM.cs",
+              "RelativeDocumentMoniker": "KUTUPHANEAPP\\LOGINFORM.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\KUTUPHANEAPP\\KUTUPHANEAPP\\LOGINFORM.cs",
+              "RelativeToolTip": "KUTUPHANEAPP\\LOGINFORM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T14:33:26.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FINESFORM.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\KUTUPHANEAPP\\KUTUPHANEAPP\\FINESFORM.cs",
+              "RelativeDocumentMoniker": "KUTUPHANEAPP\\FINESFORM.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\KUTUPHANEAPP\\KUTUPHANEAPP\\FINESFORM.cs",
+              "RelativeToolTip": "KUTUPHANEAPP\\FINESFORM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T13:49:11.99Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

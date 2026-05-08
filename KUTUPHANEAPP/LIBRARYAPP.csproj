@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{514BD086-7111-4B88-93B9-09E98FE358A4}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>KUTUPHANEAPP</RootNamespace>
+    <AssemblyName>KUTUPHANEAPP</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DevExpress.Charts.v25.1.Core, Version=25.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Data.Desktop.v25.1, Version=25.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Data.v25.1, Version=25.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Drawing.v25.1, Version=25.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Printing.v25.1.Core, Version=25.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Utils.v25.1, Version=25.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraBars.v25.1, Version=25.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v25.1, Version=25.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraCharts.v25.1.UI, Version=25.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v25.1.Wizard, Version=25.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraEditors.v25.1, Version=25.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraGrid.v25.1, Version=25.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraLayout.v25.1, Version=25.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraPrinting.v25.1, Version=25.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="PresentationCore" />
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Remoting" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BOOKSRECORDFORM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BOOKSRECORDFORM.Designer.cs">
+      <DependentUpon>BOOKSRECORDFORM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FINESFORM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FINESFORM.Designer.cs">
+      <DependentUpon>FINESFORM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="INDEXFORM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="INDEXFORM.Designer.cs">
+      <DependentUpon>INDEXFORM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="KUTUPHANEDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>KUTUPHANEDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="KUTUPHANEDataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>KUTUPHANEDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="KUTUPHANEDataSet2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>KUTUPHANEDataSet2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="KUTUPHANEDataSet3.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>KUTUPHANEDataSet3.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="LOANFORM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LOANFORM.Designer.cs">
+      <DependentUpon>LOANFORM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LOGINFORM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LOGINFORM.Designer.cs">
+      <DependentUpon>LOGINFORM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MEMBERRECORDFORM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MEMBERRECORDFORM.Designer.cs">
+      <DependentUpon>MEMBERRECORDFORM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RAPORTFORM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RAPORTFORM.Designer.cs">
+      <DependentUpon>RAPORTFORM.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="BOOKSRECORDFORM.resx">
+      <DependentUpon>BOOKSRECORDFORM.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FINESFORM.resx">
+      <DependentUpon>FINESFORM.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="INDEXFORM.resx">
+      <DependentUpon>INDEXFORM.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LOANFORM.resx">
+      <DependentUpon>LOANFORM.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LOGINFORM.resx">
+      <DependentUpon>LOGINFORM.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MEMBERRECORDFORM.resx">
+      <DependentUpon>MEMBERRECORDFORM.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="RAPORTFORM.resx">
+      <DependentUpon>RAPORTFORM.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="KUTUPHANEDataSet.xsc">
+      <DependentUpon>KUTUPHANEDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="KUTUPHANEDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>KUTUPHANEDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="KUTUPHANEDataSet.xss">
+      <DependentUpon>KUTUPHANEDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="KUTUPHANEDataSet1.xsc">
+      <DependentUpon>KUTUPHANEDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="KUTUPHANEDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>KUTUPHANEDataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="KUTUPHANEDataSet1.xss">
+      <DependentUpon>KUTUPHANEDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="KUTUPHANEDataSet2.xsc">
+      <DependentUpon>KUTUPHANEDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="KUTUPHANEDataSet2.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>KUTUPHANEDataSet2.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="KUTUPHANEDataSet2.xss">
+      <DependentUpon>KUTUPHANEDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="KUTUPHANEDataSet3.xsc">
+      <DependentUpon>KUTUPHANEDataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="KUTUPHANEDataSet3.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>KUTUPHANEDataSet3.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="KUTUPHANEDataSet3.xss">
+      <DependentUpon>KUTUPHANEDataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
